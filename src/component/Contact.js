@@ -1,7 +1,7 @@
 const cardsInfo = [
 
     {
-        id: 12,
+        id: 1,
         imgURL: 'https://www.cfr.org/sites/default/files/styles/open_graph_article/public/image/2019/08/Nigeria-Lagos-Victoria-Island-Urbanization.jpg?h=49d06cac',
         country: 'Nigeria',
         pTxt: 'Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dignissimos aliquam voluptates dolore et odio saepe delectus deserunt totam facere eligendi, dolorem neque tempora repellat deleniti error voluptate, optio alias consectetur!',

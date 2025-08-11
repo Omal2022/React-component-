@@ -33,8 +33,8 @@ function Name() {
             <contactCard key={id} {...CardDesign} />
           ))} */}
 
-          {contactCard.map((items, id) => (
-            <CardDesign key={id} {...items} />
+          {contactCard.map((items) => (
+            <CardDesign key={items.id} {...items} />
           ))}
 
           {/* {contactCard.map((items, id) => (
